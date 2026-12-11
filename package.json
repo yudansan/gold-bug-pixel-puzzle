@@ -1,0 +1,16 @@
+{
+  "name": "gold-bug-pixel-puzzle",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《金甲虫：骷髅之眼》——基于爱伦·坡《金甲虫》的网页端极简像素风场景解谜游戏",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

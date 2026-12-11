@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>金甲虫：骷髅之眼</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="top-bar">
+        <div class="title-group">
+          <span class="game-badge">GOLD-BUG</span>
+          <h1 id="scene-title">沙利文岛 · 海滩与木屋</h1>
+        </div>
+        <nav id="scene-nav" class="scene-nav" aria-label="场景切换"></nav>
+        <div class="tool-buttons">
+          <button id="btn-hint" class="px-btn" title="提示">提示</button>
+          <button id="btn-mute" class="px-btn" title="音效开关">音效:开</button>
+          <button id="btn-reset" class="px-btn px-btn-danger" title="重新开始">重置</button>
+        </div>
+      </header>
+
+      <main class="stage-wrap">
+        <div class="canvas-frame">
+          <canvas id="game-canvas" width="320" height="180"></canvas>
+          <div id="bubble-toast" class="bubble-toast hidden"></div>
+          <div id="overlay-layer" class="overlay-layer hidden"></div>
+        </div>
+      </main>
+
+      <footer class="inventory-bar">
+        <div class="inv-label">道具</div>
+        <div id="inventory-slots" class="inventory-slots"></div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
